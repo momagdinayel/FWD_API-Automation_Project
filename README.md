@@ -5,7 +5,7 @@
 ![newman](https://img.shields.io/badge/newman-6.2.3-FF6C37)
 ![Node](https://img.shields.io/badge/Node-22-339933?logo=nodedotjs&logoColor=white)
 
-API test collections written in **Postman**, built as a project for the Udacity *Front-End Web Development* (FWD) program. Part 1 tests the **Authors** resource of the public [Fake REST API](https://fakerestapi.azurewebsites.net/index.html) (Swagger). Part 2 tests a set of **Trello REST API** calls (boards and lists). The Authors collection runs weekly on GitHub Actions with newman.
+API test collections written in **Postman**, built as a project for the Udacity FWD (Egypt FUTURE WORK IS DIGITAL) program. Part 1 tests the **Authors** resource of the public [Fake REST API](https://fakerestapi.azurewebsites.net/index.html) (Swagger). Part 2 tests a set of **Trello REST API** calls (boards and lists). The Authors collection runs weekly on GitHub Actions with newman.
 
 ## What it covers
 
