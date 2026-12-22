@@ -401,7 +401,7 @@
 		"bearer": [
 			{
 				"key": "token",
-				"value": "bbd8cc6c386b3658ee8baf8c12d792a98157a9823046acb32f14bed01697985f",
+				"value": "YOUR_TRELLO_TOKEN",
 				"type": "string"
 			}
 		]
@@ -429,11 +429,11 @@
 	"variable": [
 		{
 			"key": "Key",
-			"value": "b4f1b19a80d51dc12966771e7df7d35d"
+			"value": "YOUR_TRELLO_KEY"
 		},
 		{
 			"key": "Token",
-			"value": "bbd8cc6c386b3658ee8baf8c12d792a98157a9823046acb32f14bed01697985f"
+			"value": "YOUR_TRELLO_TOKEN"
 		},
 		{
 			"key": "id",

@@ -98,5 +98,5 @@ CI uploads `newman-results/authors.html` (htmlextra) and `authors.json` as the *
 
 ## Changelog
 
-- **2026-12**: added a GitHub Actions workflow that runs the Authors collection with newman 6.2.3 on Node 22 and publishes an htmlextra report. Added a `.gitignore` and this README, and moved the Trello screenshot to `docs/`. No collection changes.
+- **2026-12**: added a GitHub Actions workflow that runs the Authors collection with newman 6.2.3 on Node 22 and publishes an htmlextra report. Added a `.gitignore` and this README, and moved the Trello screenshot to `docs/`. Replaced the Trello API key and token that had been committed in the collection, globals and `Trello doc.txt` with `YOUR_TRELLO_KEY` / `YOUR_TRELLO_TOKEN` placeholders; no other collection changes.
 - **2022-09**: first version.

@@ -3,7 +3,7 @@
 
 
 
- API : HTTP method -> GET | https://api.trello.com/1/members/me?boards=open&key=f0f5bc17aadd094d4e6f3ad17a3520df&token=e4a44cc95a5f023bd6de5feaf290fb542ceb9585e9584c555b83c3eeabcbb3df
+ API : HTTP method -> GET | https://api.trello.com/1/members/me?boards=open&key=YOUR_TRELLO_KEY&token=YOUR_TRELLO_TOKEN
                         ->  {{URI}}/members/me?boards=open&key={{Key}}&token={{Token}}
 						
 						
