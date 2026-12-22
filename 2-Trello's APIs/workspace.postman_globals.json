@@ -3,13 +3,13 @@
 	"values": [
 		{
 			"key": "Key",
-			"value": "b04d7b633b242218f8be2ee5902d2c6e",
+			"value": "YOUR_TRELLO_KEY",
 			"type": "default",
 			"enabled": true
 		},
 		{
 			"key": "Token",
-			"value": "d4ec85cb7df75b1f11d3d66dbe92960af5808ac4c9cf462d41c97ba6571229e5",
+			"value": "YOUR_TRELLO_TOKEN",
 			"type": "default",
 			"enabled": true
 		},
