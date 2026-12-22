@@ -1,0 +1,47 @@
+name: API tests (newman)
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 5 * * 1" # weekly, detects when the public fake API changes or goes away
+
+env:
+  NEWMAN_VERSION: "6.2.3"
+  HTMLEXTRA_VERSION: "1.23.1"
+
+jobs:
+  authors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      - name: Run the Authors collection
+        # id=1 is what the Postman environment holds after a first run (it is set by the Update request)
+        run: |
+          npx --yes -p newman@${NEWMAN_VERSION} -p newman-reporter-htmlextra@${HTMLEXTRA_VERSION} \
+            newman run "1-Swagger_practicing and Postman_Testcase/Authors.postman_collection.json" \
+            -e "1-Swagger_practicing and Postman_Testcase/Live.postman_environment.json" \
+            --env-var id=1 \
+            -r cli,json,htmlextra \
+            --reporter-json-export newman-results/authors.json \
+            --reporter-htmlextra-export newman-results/authors.html \
+            --suppress-exit-code
+
+      - name: Fail on unexpected assertion failures
+        run: node scripts/check-newman-results.js newman-results/authors.json
+
+      - name: Upload the reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: newman-reports
+          path: newman-results/
+          retention-days: 14
